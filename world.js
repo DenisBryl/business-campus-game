@@ -39,6 +39,13 @@
         const k = Y * W + X; if (m[k] && !ground[k]) { ground[k] = 1; st.push([X, Y]); }
       }
     }
+    // The colour test reads the warm light on the paving in front of the kiosk door and around the
+    // lower-left lamp as an obstacle. Open those two patches of paving, but keep the lamp itself
+    // (its head and post) solid. Boxes are [x0, y0, x1, y1] in map pixels, inclusive.
+    const LIT_PAVING = [[198, 269, 258, 284], [26, 240, 58, 267]];
+    const LAMP = [[37, 244, 49, 259], [41, 259, 45, 278]];
+    for (const [x0, y0, x1, y1] of LIT_PAVING) for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) ground[y * W + x] = 1;
+    for (const [x0, y0, x1, y1] of LAMP) for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) ground[y * W + x] = 0;
     free = new Uint8Array(W * H);
     for (let y = FOOT_UP; y < H; y++) for (let x = FOOT_X; x < W - FOOT_X; x++) {
       let ok = 1;

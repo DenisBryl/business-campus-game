@@ -373,7 +373,7 @@ dialog#modal:focus { outline: none; }
 :where(#content) b { font-weight: 600; color: var(--ink); }
 :where(#content) a { color: var(--ink); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 :where(#content) a:hover { background: var(--amber-soft); }
-.eyebrow { display: block; margin-bottom: 8px; font: 600 13px/1.2 var(--pixel); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.eyebrow { display: block; margin-bottom: 8px; font: 600 14px/1.2 var(--pixel); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 
 .dialog-head {
   position: relative;
@@ -384,7 +384,7 @@ dialog#modal:focus { outline: none; }
 }
 .dialog-head h2 { margin: 2px 0 2px !important; }
 .dialog-head:not(:has(.portrait)) { grid-template-columns: minmax(0, 1fr) auto; }
-.dialog-head small { display: block; margin-bottom: 6px; font: 400 13px/1.2 var(--pixel); letter-spacing: .06em; color: var(--muted); }
+.dialog-head small { display: block; margin-bottom: 6px; font: 400 14px/1.2 var(--pixel); letter-spacing: .06em; color: var(--muted); }
 .dialog-head .role { margin: 0 !important; font-size: 14px !important; color: var(--muted) !important; }
 .uni-tag { display: inline-block; padding: 4px 8px 5px; color: #fff; font: 600 13px/1 var(--pixel); letter-spacing: .06em; }
 .uni-tag.u0 { background: var(--uA); } .uni-tag.u1 { background: var(--uB); } .uni-tag.u2 { background: var(--uC); }
@@ -431,7 +431,7 @@ dialog#modal:focus { outline: none; }
 .welcome-card::before { top: -18px; width: 24px; height: 18px; background: var(--ink); }
 .welcome-card::after { top: -9px; left: 31px; width: 15px; height: 12px; background: var(--paper-3); }
 .welcome-mark { display: none; }
-.welcome-card small { display: block; margin-bottom: 6px; font: 600 12px/1.2 var(--pixel); letter-spacing: .06em; color: var(--muted); }
+.welcome-card small { display: block; margin-bottom: 6px; font: 600 13px/1.2 var(--pixel); letter-spacing: .06em; color: var(--muted); }
 .welcome-card p { margin: 0 !important; font-size: 17.5px !important; }
 
 /* Information card being read */
@@ -443,7 +443,7 @@ dialog#modal:focus { outline: none; }
 }
 .topic-visual { width: 80px; height: 80px; display: grid; place-items: center; background: var(--paper-2); box-shadow: var(--f2); margin: 2px; }
 .topic-visual .icon { width: 64px; height: 64px; }
-.topic-copy small { display: block; margin-bottom: 6px; font: 600 12px/1.2 var(--pixel); letter-spacing: .06em; color: var(--muted); }
+.topic-copy small { display: block; margin-bottom: 6px; font: 600 13px/1.2 var(--pixel); letter-spacing: .06em; color: var(--muted); }
 .topic-copy h3 { margin-bottom: 10px !important; }
 .topic-copy p { margin: 0 !important; font-size: 17.5px !important; line-height: 1.62 !important; }
 
@@ -489,8 +489,8 @@ dialog#modal:focus { outline: none; }
   font-size: 15.5px !important;
 }
 fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
-legend { padding: 0; margin-bottom: 12px; font: 600 18px/1.3 var(--pixel); color: var(--ink); }
-.field { display: block; margin: 0 0 20px; font: 600 16px/1.35 var(--pixel); color: var(--ink); }
+legend { padding: 0; margin-bottom: 12px; font: 600 18px/1.4 var(--text); color: var(--ink); }
+.field { display: block; margin: 0 0 20px; font: 600 16px/1.4 var(--text); color: var(--ink); }
 .field small { display: block; margin-top: 8px; font: 400 14px/1.5 var(--text); color: var(--muted); }
 .field small b { color: var(--ink); }
 input[type="text"], input[type="number"] {
