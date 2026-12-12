@@ -325,7 +325,7 @@ html[lang="th"] .program-sign span { font-family: var(--text); font-size: calc(v
 .dpad {
   flex: none;
   display: none;
-  grid-template-columns: repeat(3, 40px); grid-template-rows: repeat(3, 40px); gap: 4px;
+  grid-template-columns: repeat(3, 48px); grid-template-rows: repeat(3, 48px); gap: 4px;
   margin: 2px;
 }
 .dpad button { border: 0; padding: 0; background: var(--night-3); color: var(--paper); font: 700 16px/1 var(--pixel); box-shadow: 0 0 0 2px #120d17; display: grid; place-items: center; touch-action: none; }
@@ -335,7 +335,7 @@ html[lang="th"] .program-sign span { font-family: var(--text); font-size: calc(v
 .dpad #talk { grid-area: 2 / 2; background: var(--amber); color: var(--ink); }
 .dpad [data-move="right"] { grid-area: 2 / 3; }
 .dpad [data-move="down"] { grid-area: 3 / 2; }
-.dpad i { width: 0; height: 0; border: 7px solid transparent; }
+.dpad i { width: 0; height: 0; border: 9px solid transparent; }
 .dpad [data-move="up"] i { border-bottom-color: currentColor; border-top-width: 0; }
 .dpad [data-move="down"] i { border-top-color: currentColor; border-bottom-width: 0; }
 .dpad [data-move="left"] i { border-right-color: currentColor; border-left-width: 0; }
@@ -720,3 +720,13 @@ dialog#modal.language-picker::backdrop { background: var(--night); }
   .npc::before { animation: none; }
   .player.walking .sprite { animation-duration: .8s; }
 }
+
+/* Next step: the compare button blinks a frame once all universities are studied. */
+.compare-button.next { animation: next-step 1.2s steps(1) infinite; }
+@keyframes next-step { 50% { outline: 3px solid var(--ink); outline-offset: 4px; } }
+@media (prefers-reduced-motion: reduce) { .compare-button.next { animation: none; outline: 3px solid var(--ink); outline-offset: 4px; } }
+.next-step { margin: 14px 0 0; font-weight: 600; }
+
+/* Map and joystick: holding a finger down must not select text or open the long-press menu. */
+.play, .play * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.dpad { touch-action: none; }

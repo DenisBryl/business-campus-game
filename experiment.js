@@ -35,7 +35,7 @@ const ITEMS=[
 function create(mode,group){
  if(mode!=='model5'||!Number.isInteger(group)||group<1||group>4)throw Error('Invalid experiment condition');
  const brand=group===2||group===4,genAI=group===3||group===4;
- const common={months:6,price:60000,schedule:'один вечер в неделю',format:'Онлайн-занятия с разбором кейсов и практической работой в группе.',finalProject:'План развития собственной компании',defense:'Публичная презентация перед аттестационной комиссией с обоснованием решений и ответами на вопросы. Оцениваются качество анализа, реализуемость плана и аргументация.',showBrand:true,showReputation:false,showRanking:false,showAI:true,ai:false};
+ const common={months:6,price:60000,schedule:'один вечер в неделю',format:'Онлайн-занятия с разбором кейсов и практической работой в группе.',finalProject:'план развития собственной компании',defense:'Публичная презентация перед аттестационной комиссией с обоснованием решений и ответами на вопросы. Оцениваются качество анализа, реализуемость плана и аргументация.',showBrand:true,showReputation:false,showRanking:false,showAI:true,ai:false};
  const profiles=[
   {...common,id:0,name:'University A',brand:false,ai:false},
   {...common,id:1,name:'University B',brand,ai:genAI,price:brand||genAI?72000:60000},

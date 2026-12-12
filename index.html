@@ -59,10 +59,10 @@
       <button class="npc npc2" data-npc="2" aria-label="Открыть материалы University C"><span>Эксперт</span></button>
       <div id="player" class="player"><div class="name">ВАШ ГЕРОЙ</div><i class="sprite"></i></div>
     </div>
-    <div class="msgbar"><p class="tip" id="tip">Исследуйте кампус. Нажмите на университет, чтобы начать разговор.</p><p class="keys">WASD / стрелки · E — разговор</p><div class="dpad"><button data-move="up" aria-label="Вверх"><i></i></button><button data-move="left" aria-label="Влево"><i></i></button><button id="talk">E</button><button data-move="right" aria-label="Вправо"><i></i></button><button data-move="down" aria-label="Вниз"><i></i></button></div></div>
+    <div class="msgbar"><p class="tip" id="tip">Нажмите на любое место карты, чтобы идти туда, или на университет, чтобы начать разговор.</p><p class="keys">WASD / стрелки, E — разговор</p><div class="dpad"><button data-move="up" aria-label="Вверх"><i></i></button><button data-move="left" aria-label="Влево"><i></i></button><button id="talk">E</button><button data-move="right" aria-label="Вправо"><i></i></button><button data-move="down" aria-label="Вниз"><i></i></button></div></div>
   </section>
 </main>
-<dialog id="modal" autofocus><div id="content"></div></dialog>
+<dialog id="modal" tabindex="-1"><div id="content"></div></dialog>
 <script src="config.js"></script><script src="sprites.js"></script><script src="world.js"></script>
 <script src="experiment.js"></script>
 <script src="app.js"></script>
